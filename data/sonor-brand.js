@@ -371,7 +371,7 @@ window.__SONOR_BRAND__ = {
       resCabling:  'https://apps.sonor.co.uk/sonor-resources/cabling/av-cabling-guide.html',
       resNetwork:  'https://apps.sonor.co.uk/sonor-resources/networking/av-networking-guide.html',
       resXeroApi:  'https://apps.sonor.co.uk/sonor-resources/xero-api/',
-      resWqApi:    'https://github.com/sonorltd/sonor-wq-api',
+      resWqApi:    'https://apps.sonor.co.uk/sonor-wq-api/',
       landingPages:   'https://apps.sonor.co.uk/sonor-master/landing-pages.html',
       gbpPhotos:      'https://apps.sonor.co.uk/sonor-master/gbp-photos.html',
       emailTemplates: 'https://apps.sonor.co.uk/sonor-master/email-templates.html',
